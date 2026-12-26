@@ -8,14 +8,29 @@
 				{
 					"PatchPropertyValue": [
 						"m_eSoundFootwearType",
-						{ "Set": { "type": "EHM5SoundFootwearType", "value": "EFWT_BOOTS" } },
+						{
+							"Set": {
+								"type": "EHM5SoundFootwearType",
+								"value": "EFWT_BOOTS"
+							}
+						},
 						false
 					]
 				}
 			]
 		},
-		{ "PatchEntity": ["2b331f97f6be336b", { "SetFactory": "00226500129DAE6F" }] },
-		{ "PatchEntity": ["2b331f97f6be336b", { "SetBlueprint": "00C20A675DAE3EAA" }] }
+		{
+			"PatchEntity": [
+				"2b331f97f6be336b",
+				{ "SetFactory": "00226500129DAE6F" }
+			]
+		},
+		{
+			"PatchEntity": [
+				"2b331f97f6be336b",
+				{ "SetBlueprint": "00C20A675DAE3EAA" }
+			]
+		}
 	],
 	"patchVersion": 7
 }
